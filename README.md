@@ -1,3 +1,6 @@
+
+upstream: https://github.com/rockorager/zeit
+
 # zeit
 
 A time library written in zig.

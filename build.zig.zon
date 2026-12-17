@@ -1,6 +1,5 @@
 .{
     .name = .zeit,
-    .fingerprint = 0x888df3e4939b8ee4,
     .version = "0.10.0",
     .dependencies = .{},
     .paths = .{
@@ -9,5 +8,6 @@
         "build.zig.zon",
         "src",
     },
-    .minimum_zig_version = "0.17.1",
+    .minimum_zig_version = "0.18.0-dev.1813+f034c7617",
+    .fingerprint = 0x888df3e497d8014f,
 }
